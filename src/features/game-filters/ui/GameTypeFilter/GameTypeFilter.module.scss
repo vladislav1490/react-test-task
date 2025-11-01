@@ -1,0 +1,48 @@
+.filterWrapper {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.label {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.selectContainer {
+  position: relative;
+}
+
+.select {
+  width: 140px;
+  height: 40px;
+  padding: 10px;
+  background-color: transparent;
+  border: 1px solid #ba8e47;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  align-items: center;
+
+  &:focus {
+    outline: none;
+    border-color: #f39c12;
+  }
+}
+
+.arrowIcon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+  height: 7px;
+  pointer-events: none;
+}

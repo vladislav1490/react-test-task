@@ -1,0 +1,56 @@
+@use 'sass:color';
+
+.searchContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1;
+  color: #ffffff;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.input {
+  width: 356px;
+  height: 40px;
+  padding: 10px 20px 10px 50px;
+  background-color: transparent;
+  border: 1px solid #ba8e47;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+
+  &::placeholder {
+    color: #ffffff80;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: #f39c12;
+  }
+
+  &::-webkit-search-cancel-button,
+  &::-webkit-search-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+  }
+}
+
+.searchIcon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}

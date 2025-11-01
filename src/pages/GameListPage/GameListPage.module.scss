@@ -1,0 +1,44 @@
+.gamePage {
+  margin: 0 20px;
+  padding: 0;
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  font-size: 1.5rem;
+  color: #ffffff80;
+}
+
+.error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  font-size: 1.2rem;
+  color: #ff4d4d;
+}
+
+.providerHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 5px;
+  height: 40px;
+}
+
+.providerIcon {
+  width: 30px;
+  height: 30px;
+}
+
+.providerTitle {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: #ffffff;
+  margin: 0;
+}

@@ -1,0 +1,19 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(191.11px, 1fr));
+
+  gap: 20px;
+  align-items: start;
+}
+
+.trigger {
+  height: 50px;
+  width: 100%;
+}
+
+.notFound {
+  padding: 40px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ffffff80;
+}

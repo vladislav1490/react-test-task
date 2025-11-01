@@ -1,0 +1,52 @@
+@use 'sass:color';
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 10px;
+  max-width: 1920px;
+  margin: 0 auto 10px auto;
+  padding: 10px 0;
+}
+
+.panel {
+  display: flex;
+  align-items: center;
+  background-color: #1f1f1f;
+  border-radius: 10px;
+  padding: 9px 20px;
+  height: 80px;
+}
+
+.leftPanel {
+  @extend .panel;
+  flex-grow: 1;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.rightPanel {
+  @extend .panel;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.searchButton {
+  width: 94px;
+  height: 40px;
+  padding: 11px 15px;
+  margin-top: 19px;
+  background-color: #f0da7d;
+  border: none;
+  color: #1b020e;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: color.adjust(#f0da7d, $lightness: -10%);
+  }
+}
